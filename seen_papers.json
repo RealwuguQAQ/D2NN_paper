@@ -1,7 +1,7 @@
 {
   "last_notification": {
-    "date": "2026-12-03",
-    "sent_at": "2026-12-03T06:39:42.893074+08:00"
+    "date": "2026-12-04",
+    "sent_at": "2026-12-04T09:57:34.221713+08:00"
   },
   "seen": {
     "arxiv:2608.12300v1": {
@@ -58,6 +58,13 @@
       "sent_at": "2026-12-03T06:39:42.893074+08:00",
       "title": "DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation",
       "url": "http://arxiv.org/abs/2612.01070v1",
+      "venue": "arXiv (preprint)"
+    },
+    "arxiv:2612.03192v1": {
+      "date": "2026-12-02",
+      "sent_at": "2026-12-04T09:57:34.221713+08:00",
+      "title": "Parallel dispersion-mapped optical computing at the optical I/O interface",
+      "url": "http://arxiv.org/abs/2612.03192v1",
       "venue": "arXiv (preprint)"
     },
     "doi:10.1002/adom.71567": {
