@@ -1,7 +1,7 @@
 {
   "last_notification": {
-    "date": "2026-12-07",
-    "sent_at": "2026-12-07T17:45:03.349499+08:00"
+    "date": "2026-12-08",
+    "sent_at": "2026-12-08T19:49:49.037455+08:00"
   },
   "seen": {
     "arxiv:2608.12300v1": {
@@ -123,12 +123,26 @@
       "url": "https://doi.org/10.1002/lpor.72290",
       "venue": "Laser &amp; Photonics Reviews"
     },
+    "doi:10.1002/lpor.72337": {
+      "date": "2026-12-07",
+      "sent_at": "2026-12-08T19:49:49.037455+08:00",
+      "title": "Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface",
+      "url": "https://doi.org/10.1002/lpor.72337",
+      "venue": "Laser &amp; Photonics Reviews"
+    },
     "doi:10.1002/nap2.70315": {
       "date": "2026-10-22",
       "sent_at": "2026-10-23T13:58:57.892346+08:00",
       "title": "All‐Optical Dual‐Angle Diffractive Neural Networks for 2D Direction‐of‐Arrival Estimation",
       "url": "https://doi.org/10.1002/nap2.70315",
       "venue": "Nanophotonics"
+    },
+    "doi:10.1007/s44519-026-00026-2": {
+      "date": "2026-12-08",
+      "sent_at": "2026-12-08T19:49:49.037455+08:00",
+      "title": "Scalable multilayer diffractive neural network with all-optical nonlinear activation",
+      "url": "https://doi.org/10.1007/s44519-026-00026-2",
+      "venue": "PhotoniX Synergy"
     },
     "doi:10.1021/acsphotonics.6c01125": {
       "date": "2026-08-10",
