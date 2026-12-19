@@ -1,7 +1,7 @@
 {
   "last_notification": {
-    "date": "2026-12-18",
-    "sent_at": "2026-12-18T14:29:23.047730+08:00"
+    "date": "2026-12-19",
+    "sent_at": "2026-12-19T14:06:37.074288+08:00"
   },
   "seen": {
     "arxiv:2608.12300v1": {
@@ -311,6 +311,13 @@
       "title": "Quantization-aware nonlinear diffractive neural network for robust optical image reconstruction under fabrication constraints",
       "url": "https://doi.org/10.1364/oe.607289",
       "venue": "Optics Express"
+    },
+    "doi:10.1364/ol.619175": {
+      "date": "2026-12-18",
+      "sent_at": "2026-12-19T14:06:37.074288+08:00",
+      "title": "Spatial parameter sharing in diffractive neural networks for compact multitask optical classification",
+      "url": "https://doi.org/10.1364/ol.619175",
+      "venue": "Optics Letters"
     },
     "doi:10.1364/ome.604856": {
       "date": "2026-06-26",
